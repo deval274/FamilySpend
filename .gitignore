@@ -1,0 +1,13 @@
+# secrets — never commit
+.env
+.env.local
+.env*.local
+
+# dependencies & build (when Next.js arrives)
+node_modules/
+.next/
+out/
+stitch_familyspend_design_system/
+
+# OS / editor noise
+.DS_Store
